@@ -1,0 +1,71 @@
+[2026-04-30 17:58:31] OCR识别异常
+Traceback (most recent call last):
+  File "d:\cc\cc\bqyx\main.py", line 492, in _ocr_and_match_worker
+    for item in block:
+TypeError: 'NoneType' object is not iterable
+
+----------------------------------------
+[2026-04-30 17:58:32] OCR识别异常
+Traceback (most recent call last):
+  File "d:\cc\cc\bqyx\main.py", line 492, in _ocr_and_match_worker
+    for item in block:
+TypeError: 'NoneType' object is not iterable
+
+----------------------------------------
+[2026-04-30 17:59:40] OCR识别异常
+Traceback (most recent call last):
+  File "d:\cc\cc\bqyx\main.py", line 488, in _ocr_and_match_worker
+    ocr_result = ocr_engine.ocr(np.array(image), cls=True)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\paddleocr.py", line 729, in ocr
+    dt_boxes, rec_res, _ = self.__call__(img, cls, slice)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_system.py", line 109, in __call__
+    dt_boxes, elapse = self.text_detector(img)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_det.py", line 396, in __call__
+    dt_boxes, elapse = self.predict(img)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_det.py", line 255, in predict
+    self.predictor.run()
+RuntimeError: could not execute a primitive
+
+----------------------------------------
+[2026-04-30 18:00:04] OCR识别异常
+Traceback (most recent call last):
+  File "d:\cc\cc\bqyx\main.py", line 488, in _ocr_and_match_worker
+    ocr_result = ocr_engine.ocr(np.array(image), cls=True)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\paddleocr.py", line 729, in ocr
+    dt_boxes, rec_res, _ = self.__call__(img, cls, slice)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_system.py", line 109, in __call__
+    dt_boxes, elapse = self.text_detector(img)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_det.py", line 396, in __call__
+    dt_boxes, elapse = self.predict(img)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_det.py", line 255, in predict
+    self.predictor.run()
+RuntimeError: could not execute a primitive
+
+----------------------------------------
+[2026-04-30 18:00:08] OCR识别异常
+Traceback (most recent call last):
+  File "d:\cc\cc\bqyx\main.py", line 488, in _ocr_and_match_worker
+    ocr_result = ocr_engine.ocr(np.array(image), cls=True)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\paddleocr.py", line 729, in ocr
+    dt_boxes, rec_res, _ = self.__call__(img, cls, slice)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_system.py", line 134, in __call__
+    img_crop_list, angle_list, elapse = self.text_classifier(img_crop_list)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\paddleocr\tools\infer\predict_cls.py", line 114, in __call__
+    self.predictor.run()
+RuntimeError: could not execute a primitive
+
+----------------------------------------
+[2026-04-30 19:04:56] OCR识别异常
+Traceback (most recent call last):
+  File "d:\cc\cc\bqyx\main.py", line 492, in _ocr_and_match_worker
+    for item in block:
+TypeError: 'NoneType' object is not iterable
+
+----------------------------------------
+[2026-04-30 19:04:59] OCR识别异常
+Traceback (most recent call last):
+  File "d:\cc\cc\bqyx\main.py", line 492, in _ocr_and_match_worker
+    for item in block:
+TypeError: 'NoneType' object is not iterable
+
+----------------------------------------

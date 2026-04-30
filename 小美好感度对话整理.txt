@@ -1,0 +1,157 @@
+       this.xiaoMei = <data name="XiaoMei">
+	<father cn="好感度-冷漠" type="lv_1">
+		<talk>我说过了，我不需要你的帮助，给我滚远点。</talk>
+		<talk>我对你的殷勤没有兴趣，离我远点。</talk>
+		<talk>信不信我宰了你！</talk>
+		<talk>真后悔加入你们。</talk>
+		<talk>你送的都是什么破东西？</talk>
+		<talk>我不想见到你们。</talk>
+		<talk>你这种小角色，还不值得我花时间。</talk>
+		<talk>别在我面前装可怜，我不吃这一套。</talk>
+	</father>
+	
+	<father cn="好感度-低" type="lv_2">
+		
+		<talk>我想回到亚瑟身边。</talk>
+		<talk>活着真没劲。</talk>
+		<talk>我和小樱合不来。</talk>
+		<talk>我的父母欺骗了我。</talk>
+		<talk>你不用老想着安慰我。</talk>
+		<talk>让我一个人去外面走走。</talk>
+		<talk>我觉得自己还是放不下。</talk>
+	</father>
+	
+	<father cn="好感度-中" type="lv_4">
+		<talk>我得想想怎么适应这里的生活。</talk>
+		<talk>这里确实和天鹰很不一样。</talk>
+		<talk>我要是生气了，可能会变成僵尸哦，你怕不怕？</talk>
+		<talk>你们的技能都会变成我的囊中之物。</talk>
+		<talk>听她们说你是个朝三暮四的人。</talk>
+		<talk>希望你能对小樱好点。</talk>
+		<talk>我也不知道我在高地能待多久。</talk>
+	</father>
+	
+	<father cn="好感度-高" type="lv_5">
+		<talk>不要过来，我习惯心里空空的感觉。</talk>
+		<talk>我们还是保持点距离，我害怕我会……</talk>
+		<talk>最近总是梦见你。</talk>
+		<talk>我最近有点失眠，你能陪我聊聊天吗？</talk>
+		<talk>想跟你讲讲我过去的事。</talk>
+		<talk>我知道你很关心我。</talk>
+		<talk>走，让我给你展示一下我的超能力。</talk>
+		<talk>我们俩这样好像有点奇怪。</talk>
+		<talk>我不想被她们孤立。</talk>
+	</father>
+	
+	<father cn="好感度-亲近" type="lv_7">
+		<talk>我好像无法控制自己的感情。</talk>
+		<talk>我和小樱，你更喜欢谁？</talk>
+		<talk>我得跟她们好好学学魅惑技能。</talk>
+		<talk>我不会向她们那样对你言听计从。</talk>
+		<talk>你不会轻易得到我的心的。</talk>
+		<talk>你别以为可以随意玩弄我的感情。</talk>
+		<talk>我不喜欢你跟她们俩走得很近。</talk>
+		<talk>是不是因为我和小樱长得很像，所以你才……</talk>
+	</father>
+	
+	<father cn="好感度-挚爱" type="lv_8">
+		<talk>如果你敢背叛我，我会让你知道什么叫做后悔。</talk>
+		<talk>我的任何要求，你都不能拒绝！</talk>
+		<talk>你的心里只能有我一个人。</talk>
+		<talk>再让我看到你和别人的女人眉来眼去，我就把你变成太监！</talk>
+		<talk>失去我将会是你最大的损失。</talk>
+		<talk>惹我生气，我会变成僵尸来陪你！</talk>
+		<talk>我从来没有这样想占有一个人。</talk>
+		<talk>你穿这件衣服看起来真好看，但我不允许你穿给其他女人看。</talk>
+		<talk>你不能离开我，否则我会活不下去。</talk>
+	</father>	
+	
+	
+	
+	
+	<father cn="连续1周没收到礼物" type="noGiftOneWeek">
+		<talk>我是个不需要礼物的女人。</talk>
+		<talk>没人关心我。</talk>
+	</father>
+	<father cn="战斗中死亡1次" type="die">
+		<talk>你们的战斗力太弱了！</talk>
+		<talk>跟你们配合，一点默契都没有。</talk>
+	</father>
+	<father cn="1次战斗没有出场" type="noShow">
+		<talk>我在这是不是不受欢迎？</talk>
+		<talk>我果然是个外人。</talk>
+		<talk>带我出去，让我给你展示一下我的超能力。</talk>
+	</father>
+	<father cn="物品">
+		
+		<talk things="优胜券,军队功勋牌" type="like">你背包里一堆优胜券留着干嘛？</talk>
+		<talk things="优胜券,军队功勋牌" type="like">给我搞几个基因体。</talk>
+		<talk things="优胜券,军队功勋牌" type="like">军队的黄金捐献有什么用？</talk>
+		<talk things="优胜券,军队功勋牌" type="hate">我不喜欢兑换东西。</talk>
+		
+		<talk things="转化石" type="like">怎么升级尸宠资质？</talk>
+		<talk things="转化石" type="like">有个转化套装的功能，你是不是很久没用了？</talk>
+		<talk things="转化石" type="hate">我的武器不用升级！</talk>
+		
+		<talk things="强化石" type="like">我的运气太差了，消耗了几百颗石头，武器却变得更差了！</talk>
+		<talk things="强化石" type="like">把小樱那带强化的装备给我。</talk>
+		<talk things="强化石" type="hate">我的武器不用强化，谢谢！</talk>
+		
+		<talk things="神能石" type="like">我的技能冷却时间太长了。</talk>
+		<talk things="神能石" type="like">怎么让我变成僵尸后变得更强？</talk>
+		<talk things="神能石" type="hate">别跟我谈论任何关于超能力的事。</talk>
+		
+		<talk things="弹药箱" type="like">能不能给我配点子弹充足的武器？</talk>
+		<talk things="弹药箱" type="like">你们的弹药库是不是被炸了？</talk>
+		<talk things="弹药箱" type="hate">今天一闻到火药味儿就想吐。</talk>
+		
+		<talk things="血石" type="like">有什么办法可以提高载具的耐久？</talk>
+		<talk things="血石" type="like">能不能整一个高资质的尸宠？</talk>
+		<talk things="血石" type="hate">现在的尸宠和载具都派不上用场。</talk>
+		
+		
+		<talk things="强化剂,催化剂" type="like">给我一只80级的尸宠干嘛？</talk>
+		<talk things="强化剂,催化剂" type="like">怎么样给尸宠换一个更拉风的外观？</talk>
+		<talk things="强化剂,催化剂" type="hate">尸宠一点用都没有，不要老想着升级它们。</talk>
+		
+		
+		<talk things="传奇宝箱,稀有宝箱,远古宝箱,异虎宝箱" type="like">听说哪里可以直接抽到武器？</talk>
+		<talk things="传奇宝箱,稀有宝箱,远古宝箱,异虎宝箱" type="like">听说哪里可以直接抽到载具？</talk>
+		<talk things="传奇宝箱,稀有宝箱,远古宝箱,异虎宝箱" type="like">听说哪里可以直接兑换时装？</talk>
+		<talk things="传奇宝箱,稀有宝箱,远古宝箱,异虎宝箱" type="hate">你给我的箱子都是臭的！</talk>
+		
+		
+		<talk things="碎片" type="like">我想合成一把武器玩玩。</talk>
+		<talk things="碎片" type="like">我喜欢拼乐高积木。</talk>
+		<talk things="碎片" type="hate">谁把我的花瓶给弄碎了？</talk>
+		
+		<talk things="装扮券" type="like">你这高地的布局不合理，需要改改。</talk>
+		<talk things="装扮券" type="like">能不能弄几个花瓶给我？</talk>
+		<talk things="装扮券" type="hate">高地上的东西没几个好看的。</talk>
+		
+		<talk things="时空令牌" type="like">你是不是想让我叫天鹰的旧部过来帮忙？</talk>
+		<talk things="时空令牌" type="like">人多力量大！</talk>
+		<talk things="时空令牌" type="hate">让我一个人去大陆上逛逛。</talk>
+	</father>
+	
+	<father cn="功能">
+		<talk type="gift300" cn="惊喜">我真不知道该说啥……</talk>
+		<talk type="gift300" cn="惊喜">你比亚瑟还懂我。</talk>
+		<talk type="gift100" cn="喜欢">你这小子还挺机灵的。</talk>
+		<talk type="gift100" cn="喜欢">这东西有点意思。</talk>
+		<talk type="gift50" cn="贵重">你这人真浮夸！</talk>
+		<talk type="gift50" cn="贵重">跟我装大款是不是？</talk>
+		<talk type="gift1" cn="一般">这是什么玩意儿？</talk>
+		<talk type="gift_50" cn="讨厌">真恶心。</talk>
+		<talk type="gift_50" cn="讨厌">跟你没法交流。</talk>
+		<talk type="gift_50" cn="讨厌">就你这样还能追到女孩子？</talk>
+		
+		
+		<talk type="beforeGift" cn="送礼物之前">你想干嘛？</talk>
+		<talk type="beforeGift" cn="送礼物之前">别把我认成小樱了。</talk>
+		
+		
+		<talk type="beforeGift3" cn="送礼物之前">没见过像你这么墨迹的人。</talk>
+		<talk type="beforeGift3" cn="送礼物之前">是不是背包里没东西了？</talk>
+	</father>
+</data>;
